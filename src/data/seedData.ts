@@ -1,0 +1,242 @@
+import { ChatThread, LostFoundItem, StudentUser } from '../types/temuKampus';
+
+export const DEMO_USER: StudentUser = {
+  id: 'usr-naufal',
+  fullName: 'Naufal Putra Pratama',
+  nim: '1414425024',
+  phone: '085890391831',
+  email: 'naufal.putra@mhs.unj.ac.id',
+  password: 'unj2026',
+  instagram: '@naufalputra.p',
+  faculty: 'Universitas Negeri Jakarta',
+};
+
+export const INITIAL_USERS: StudentUser[] = [
+  DEMO_USER,
+  {
+    id: 'usr-nadia',
+    fullName: 'Nadia Larasati',
+    nim: '1512624018',
+    phone: '081288349012',
+    email: 'nadia.larasati@mhs.unj.ac.id',
+    password: 'unj2026',
+    instagram: '@nadia.unj',
+    faculty: 'FBS UNJ',
+  },
+  {
+    id: 'usr-reyna',
+    fullName: 'Reyna Aulia',
+    nim: '1304624041',
+    phone: '085719204455',
+    email: 'reyna.aulia@mhs.unj.ac.id',
+    password: 'unj2026',
+    instagram: '@reyna.auliaa',
+    faculty: 'FMIPA UNJ',
+  },
+  {
+    id: 'usr-alicya',
+    fullName: 'Alicya Putri',
+    nim: '1701624009',
+    phone: '081398761234',
+    email: 'alicya.putri@mhs.unj.ac.id',
+    password: 'unj2026',
+    instagram: '',
+    faculty: 'FEB UNJ',
+  },
+  {
+    id: 'usr-syafiqa',
+    fullName: 'Syafiqa Zahra',
+    nim: '1503624055',
+    phone: '085611223344',
+    email: 'syafiqa.zahra@mhs.unj.ac.id',
+    password: 'unj2026',
+    instagram: '@syafiqa.ft',
+    faculty: 'FT UNJ',
+  },
+];
+
+export const INITIAL_ITEMS: LostFoundItem[] = [
+  {
+    id: 'item-101',
+    title: 'Earbuds TWS Soundwave Putih',
+    reportType: 'Temuan',
+    status: 'Ditemukan',
+    category: 'Elektronik',
+    location: 'UPT Perpustakaan UNJ',
+    zone: 'Zona Gedung & Perpustakaan',
+    eventTime: 'Hari ini, 10:15 WIB',
+    description:
+      'Ditemukan di meja baca lantai 2 dekat rak referensi. Charging case masih penuh baterai dan lampu indikator menyala putih.',
+    imageUrl: '/src/assets/images/item_tws_earbuds_1796772841899.jpg',
+    authorId: 'usr-nadia',
+    authorName: 'Nadia Larasati',
+    authorNim: '1512624018',
+    authorInstagram: '@nadia.unj',
+    createdAt: '2026-12-08T10:20:00.000Z',
+  },
+  {
+    id: 'item-102',
+    title: 'Kalkulator Scientific Casio fx-991ES',
+    reportType: 'Hilang',
+    status: 'Dicari',
+    category: 'Perlengkapan Kuliah',
+    location: 'Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA)',
+    zone: 'Zona Fakultas',
+    eventTime: 'Hari ini, 09:30 WIB',
+    description:
+      'Tertinggal di ruang kelas gedung FMIPA lantai 3 seusai kuliah Kalkulus. Ada stiker nama kecil di bagian belakang casing.',
+    imageUrl: '/src/assets/images/item_scientific_calculator_1796772841867.jpg',
+    authorId: 'usr-naufal',
+    authorName: 'Naufal Putra Pratama',
+    authorNim: '1414425024',
+    authorInstagram: '@naufalputra.p',
+    createdAt: '2026-12-08T09:45:00.000Z',
+  },
+  {
+    id: 'item-103',
+    title: 'Card Holder Kulit Navy & Lanyard KTM',
+    reportType: 'Temuan',
+    status: 'Ditemukan',
+    category: 'Dokumen & KTM',
+    location: 'Gedung SFD Tower A',
+    zone: 'Zona Gedung & Perpustakaan',
+    eventTime: 'Kemarin, 15:40 WIB',
+    description:
+      'Ditemukan di bangku taman depan lobi Gedung SFD Tower A. Berisi kartu akses mahasiswa dan kartu e-money.',
+    imageUrl: '/src/assets/images/item_card_holder_wallet_1796772842797.jpg',
+    authorId: 'usr-reyna',
+    authorName: 'Reyna Aulia',
+    authorNim: '1304624041',
+    authorInstagram: '@reyna.auliaa',
+    createdAt: '2026-12-07T15:50:00.000Z',
+  },
+  {
+    id: 'item-104',
+    title: 'Tumbler Insulated Sage Green 500ml',
+    reportType: 'Temuan',
+    status: 'Ditemukan',
+    category: 'Aksesoris',
+    location: 'Kantin Blok M',
+    zone: 'Zona Kantin',
+    eventTime: 'Kemarin, 12:30 WIB',
+    description:
+      'Tertinggal di meja tengah Kantin Blok M dekat gerai minuman. Sudah dititipkan sementara ke pengelola pos keamanan kantin.',
+    imageUrl: '/src/assets/images/item_insulated_tumbler_1796772843526.jpg',
+    authorId: 'usr-alicya',
+    authorName: 'Alicya Putri',
+    authorNim: '1701624009',
+    authorInstagram: '',
+    createdAt: '2026-12-07T12:40:00.000Z',
+  },
+  {
+    id: 'item-105',
+    title: 'Kunci Motor Honda Vario + Gantungan Biru',
+    reportType: 'Hilang',
+    status: 'Dicari',
+    category: 'Kunci & Dompet',
+    location: 'Parkir Spiral',
+    zone: 'Zona Area Parkir',
+    eventTime: 'Kemarin, 16:45 WIB',
+    description:
+      'Terjatuh di jalur turun lantai 2 Parkir Spiral UNJ. Terdapat remote keyless dan gantungan tali biru tua.',
+    authorId: 'usr-syafiqa',
+    authorName: 'Syafiqa Zahra',
+    authorNim: '1503624055',
+    authorInstagram: '@syafiqa.ft',
+    createdAt: '2026-12-07T17:00:00.000Z',
+  },
+  {
+    id: 'item-106',
+    title: 'Jaket Almamater UNJ Ukuran L',
+    reportType: 'Temuan',
+    status: 'Selesai',
+    category: 'Perlengkapan Kuliah',
+    location: 'Gedung Raden Dewi Sartika',
+    zone: 'Zona Gedung & Perpustakaan',
+    eventTime: '5 Des 2026, 14:10 WIB',
+    description:
+      'Sempat tertinggal di selasar lantai 4 Gedung Raden Dewi Sartika dan sudah berhasil dikembalikan kepada pemiliknya.',
+    authorId: 'usr-naufal',
+    authorName: 'Naufal Putra Pratama',
+    authorNim: '1414425024',
+    authorInstagram: '@naufalputra.p',
+    createdAt: '2026-12-05T14:25:00.000Z',
+  },
+];
+
+export const INITIAL_CHATS: ChatThread[] = [
+  {
+    id: 'chat-nadia-101',
+    channelType: 'user',
+    itemId: 'item-101',
+    itemTitle: 'Earbuds TWS Soundwave Putih',
+    itemLocation: 'UPT Perpustakaan UNJ',
+    itemStatus: 'Ditemukan',
+    participantId: 'usr-nadia',
+    participantName: 'Nadia Larasati',
+    participantSubtitle: 'Penemu · FBS UNJ',
+    participantInstagram: '@nadia.unj',
+    unreadCount: 1,
+    updatedAt: '10:25 WIB',
+    messages: [
+      {
+        id: 'msg-1',
+        senderId: 'usr-nadia',
+        senderName: 'Nadia Larasati',
+        text: 'Halo! Aku yang menemukan TWS putih di meja lantai 2 UPT Perpustakaan UNJ. Kalau ini milikmu, boleh sebutkan ciri goresan atau nama Bluetooth-nya ya.',
+        timestamp: '10:25 WIB',
+        read: false,
+      },
+    ],
+  },
+  {
+    id: 'chat-admin-unj',
+    channelType: 'admin',
+    participantId: 'admin-unj',
+    participantName: 'Admin Layanan Kampus UNJ',
+    participantSubtitle: 'Pos Terpadu Lost & Found Kampus A',
+    unreadCount: 1,
+    updatedAt: '08:10 WIB',
+    messages: [
+      {
+        id: 'msg-adm-1',
+        senderId: 'admin-unj',
+        senderName: 'Admin Layanan Kampus UNJ',
+        text: 'Selamat datang di Layanan Bantuan TemuKampus UNJ. Kamu bisa menitipkan atau mengambil barang terverifikasi di Pos Keamanan Utama Gedung SFD.',
+        timestamp: '08:10 WIB',
+        read: false,
+      },
+    ],
+  },
+];
+
+export const TEAM_MEMBERS = [
+  { name: 'Naufal', role: 'Lead & Product' },
+  { name: 'Nadia', role: 'UI/UX Research' },
+  { name: 'Reyna', role: 'Frontend Craft' },
+  { name: 'Syafiqa', role: 'Campus Operations' },
+  { name: 'Alicya', role: 'Visual Design' },
+  { name: 'Disa', role: 'Community Lead' },
+  { name: 'Nabila', role: 'Quality & Content' },
+];
+
+export const TESTIMONIALS = [
+  {
+    name: 'Raka Pratama',
+    faculty: 'Mahasiswa FT UNJ · Angkatan 2024',
+    quote:
+      'Dompet dan KTM saya terjatuh di sekitar Parkir Spiral sore hari. Sebelum malam, penemunya langsung menghubungi lewat chat TemuKampus dan janjian di Kantin Blok M.',
+  },
+  {
+    name: 'Salsabila Khairunnisa',
+    faculty: 'Mahasiswi FIP UNJ · Angkatan 2023',
+    quote:
+      'Filter 16 titik lokasi UNJ memudahkan banget mencari barang yang tertinggal setelah kelas di Gedung SFD Tower A. Fitur verifikasi foto bukti bikin serah terima terasa aman.',
+  },
+  {
+    name: 'Dimas Aditya',
+    faculty: 'Mahasiswa FEB UNJ · Angkatan 2025',
+    quote:
+      'Flashdisk tugas akhir sempat tertinggal di UPT Perpustakaan. Berkat notifikasi status dan kontak Instagram penemu, berkas kuliah saya selamat tepat sebelum deadline.',
+  },
+];
